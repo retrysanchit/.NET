@@ -17,7 +17,7 @@
 
 ### 3\. Control Flow Statements
 
-- [ ] Selection statements (`if`, `else`, `switch`)
+- [x] Selection statements (`if`, `else`, `switch`)
 - [ ] Iteration statements (`for`, `while`, `do-while`, `foreach`)
 - [ ] Jump statements (`break`, `continue`, `return`, `goto`)
 

@@ -4,39 +4,47 @@ class DecisionProgram
 {
   static void Main(string[] args)
   {
-        // if statement
-        int userAge = Convert.ToInt32(Console.ReadLine());
+    Console.Write("Aafno age bhana: ");
+    int userAge = Convert.ToInt32(Console.ReadLine());
 
-        if (userAge >= 18)
-        {
-            Console.WriteLine("timi aba adult bhayeu");
-        } else
-        {
-          Console.WriteLine("Condition fail bhayo");
-        }
+    // if statement
+    if (userAge >= 18)
+      Console.WriteLine("timi aba adult bhayeu.");
+    else{
+      Console.WriteLine("Timro ta age nai chhoto cha, aba feri try gar.");
+      return;
+      }
 
-        Console.WriteLine("Do you have ID? (Y/N): ");
-        bool hasID = false;
-        
-        string hasIDInput = Convert.ToBoolean(Console.Read());
-        if (hasIDInput == "Y" | "y")
+    Console.Write("Timi sanga ID chha? (Y/N): ");
+    bool hasID = false;
 
-        
+    string hasIDInput = Console.ReadLine();
 
-        if (userAge >= 18)
-        {
-            if (hasID)
-            {
-                Console.WriteLine("Entry allowed.");
-            }
-            else
-            {
-                Console.WriteLine("ID required.");
-            }
-        }
-        else
-        {
-            Console.WriteLine("Entry denied.");
-        }
+    if (hasIDInput.ToUpper().Equals("Y",StringComparison.OrdinalIgnoreCase))
+      hasID = true;
+    else if (hasIDInput.ToUpper().Equals("N",StringComparison.OrdinalIgnoreCase))
+      hasID = false;
+    else
+    {
+      Console.WriteLine("Dherai janne bhako, aba feri try gar.");
+      return;
+    }
+
+
+    if (userAge >= 18)
+    {
+      if (hasID)
+      {
+        Console.WriteLine("Aba timi bhitra jana sakchau.");
+      }
+      else
+      {
+        Console.WriteLine("ID chaiyo, aba feri try gar.");
+      }
+    }
+    else
+    {
+      Console.WriteLine("ID chaina, aba feri try gar.");
+    }
   }
 }
