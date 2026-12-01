@@ -10,10 +10,10 @@
 
 ### 2\. Data Types, Variables, and Operators
 
-- [ ] Value types and reference types
-- [ ] Variable declaration and initialization
+- [x] Value types and reference types
+- [x] Variable declaration and initialization
 - [ ] Operators and their types
-- [ ] Type casting and type conversion
+- [x] Type casting and type conversion
 
 ### 3\. Control Flow Statements
 
