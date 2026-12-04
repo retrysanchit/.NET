@@ -12,14 +12,14 @@
 
 - [x] Value types and reference types
 - [x] Variable declaration and initialization
-- [ ] Operators and their types
+- [x] Operators and their types
 - [x] Type casting and type conversion
 
 ### 3\. Control Flow Statements
 
 - [x] Selection statements (`if`, `else`, `switch`)
-- [ ] Iteration statements (`for`, `while`, `do-while`, `foreach`)
-- [ ] Jump statements (`break`, `continue`, `return`, `goto`)
+- [x] Iteration statements (`for`, `while`, `do-while`, `foreach`)
+- [x] Jump statements (`break`, `continue`, `return`, `goto`)
 
 ### 4\. Object-Oriented Programming (OOP)
 
