@@ -1,6 +1,6 @@
 using System;
 
-class Implishit
+class Explishit
 {
   static void Main(string[] args)
   {
