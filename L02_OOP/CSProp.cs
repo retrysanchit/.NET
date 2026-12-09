@@ -4,7 +4,7 @@ class Bank
 {
   private int balance;
 
-  public int Balance
+  public int Balance // name must be same! no exception
   {
     get
     {
