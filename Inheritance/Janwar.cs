@@ -1,5 +1,3 @@
-using System;
-
 namespace Inheritance
 {
   class Animal
@@ -17,11 +15,20 @@ namespace Inheritance
       System.Console.WriteLine("CHILD: Dog is dogesh bhai.");
     }
   }
+
+  class Billi : Dog
+  {
+    public Billi():base()
+    {
+      System.Console.WriteLine("Baby CHILD: Billi doing meow");
+    }
+  }
   class Janwar
   {
     static void Main(string[] args)
     {
-      Dog wolfie = new Dog();
+      // Dog wolfie = new Dog();
+      Billi janu = new Billi();
     }
   }
 }
