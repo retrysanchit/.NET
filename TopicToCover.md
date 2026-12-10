@@ -23,8 +23,8 @@
 
 ### 4\. Object-Oriented Programming (OOP)
 
-- [ ] Introduction to OOP concepts
-- [ ] Classes and objects
+- [x] Introduction to OOP concepts
+- [x] Classes and objects
 - [ ] Inheritance
 - [ ] Polymorphism
 - [ ] Encapsulation
