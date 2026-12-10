@@ -25,7 +25,7 @@
 
 - [x] Introduction to OOP concepts
 - [x] Classes and objects
-- [ ] Inheritance
+- [x] Inheritance
 - [ ] Polymorphism
 - [ ] Encapsulation
 - [ ] Abstraction

@@ -18,7 +18,7 @@ namespace Inheritance
 
   class Billi : Animal
   {
-    public Billi():base() // NOTE: This is just for the tech way to tell that call the base class as well.  With or without base class calling the output is same in both way.
+    public Billi():base() // NOTE: This is just for the tech way to tell that call the base class as well.  With or without base class calling the output is same in both way. The 'base()' actually wants to call the base class main like the reallly root.
     {
       System.Console.WriteLine("Baby CHILD: Billi doing meow");
     }
