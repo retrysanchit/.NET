@@ -1,6 +1,6 @@
 namespace Inheritance
 {
-  class Animal
+  class Animal: Dog
   {
     public Animal()
     {
@@ -8,7 +8,7 @@ namespace Inheritance
     }
   }
 
-  class Dog : Animal
+  class Dog
   {
     public Dog()
     {
@@ -16,9 +16,9 @@ namespace Inheritance
     }
   }
 
-  class Billi : Dog
+  class Billi : Animal
   {
-    public Billi():base()
+    public Billi():base() // NOTE: This is just for the tech way to tell that call the base class as well.  With or without base class calling the output is same in both way.
     {
       System.Console.WriteLine("Baby CHILD: Billi doing meow");
     }
