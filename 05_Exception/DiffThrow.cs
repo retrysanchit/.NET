@@ -26,12 +26,13 @@ class DiffThrow
   {
     try
     {
-      C();
+      // C();
+      int a = 2/0;
     }
-    catch (Exception)
+    catch (Exception e)
     {
       Console.WriteLine("LOG: error in method B");
-      throw;
+      throw e;
     }
   }
 
