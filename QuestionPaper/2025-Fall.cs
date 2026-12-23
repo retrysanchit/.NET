@@ -1,5 +1,5 @@
 /* 
-QUESTION: 2025 Fall
+QUESTION: 2025 Fall - 2a
 TASK: Create a class Employee with private fields: name (string), salary (double).
  - Create Properties Name and Salary
  - Ensure Salary cannot be negative 
