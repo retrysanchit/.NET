@@ -1,15 +1,17 @@
-using System;
-
-class IsTherePyaarWaar(bool relation) : Exception
+class IsTherePyaarWaar(bool relation)
+  : Exception(
+    relation
+    ? "Yes, we can come in a relationship."
+    : "No, we cannot come in a relationship."
+    )
 {
-  public IsTherePyaarWaar() : base(relation) { }
+  public bool Relation { get; } = relation;
 }
 
 class CustomException
 {
   static void Main()
   {
-    bool DoYouHaveFeelingForHer = true;
     bool DoYouLoveHer = true;
     bool DoesSheLoveYou = false;
 
