@@ -1,34 +1,21 @@
-class IsTherePyaarWaar(bool relation)
-  : Exception(
-    relation
-    ? "Yes, we can come in a relationship."
-    : "No, we cannot come in a relationship."
-    )
-{
-  public bool Relation { get; } = relation;
-}
+class RelationshipException(bool isMutual)
+    : Exception(isMutual ? "Yes, we can be in a relationship." : "No, we can't be in a relationship.");
 
 class CustomException
 {
-  static void Main()
-  {
-    bool DoYouLoveHer = true;
-    bool DoesSheLoveYou = false;
-
-    try
+    static void Main()
     {
-      bool relation = false;
-      if (DoYouLoveHer || DoesSheLoveYou)
-        relation = true;
+        bool doYouLoveHer = true;
+        bool doesSheLoveYou = false;
 
-      Console.WriteLine("Can we come in relationship?");
-      throw new IsTherePyaarWaar(relation);
-
+        try
+        {
+            Console.WriteLine("Can we be in a relationship?");
+            throw new RelationshipException(doYouLoveHer && doesSheLoveYou);
+        }
+        catch (RelationshipException e)
+        {
+            Console.WriteLine(e.Message);
+        }
     }
-    catch (Exception e)
-    {
-      Console.WriteLine(e.Message);
-    }
-
-  }
 }
