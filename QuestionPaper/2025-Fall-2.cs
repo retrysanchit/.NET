@@ -14,18 +14,23 @@ class Program
   {
     // price from user
     Console.Write("Enter the price: ");
-    string priceAsString = Console.ReadLine();
-    double price = Convert.ToInt32(priceAsString);
-    double discountPrice = price;
+    double price = Convert.ToDouble(Console.ReadLine());
+    double discountAmount = 0;
 
     // apply discuont
-    if (price >= 1000)
-      discountPrice = price - (price * 0.1);
+    if (price < 0)
+    {
+      Console.WriteLine("Invalid price.");
+      return;
+    }
+    else if (price >= 1000)
+      discountAmount = price * 0.10;
     else if (price >= 500)
-      discountPrice = price - (price * 0.05);
-    else if (price < 500 && price >= 0)
-      discountPrice = price * 0;
+      discountAmount = price * 0.05;
 
-    Console.WriteLine($"Your bill will be Rs. {(price - discountPrice):F2} with Rs. {discountPrice:F2} OFF");
+    double finalPrice = price - discountAmount;
+
+    Console.WriteLine($"Discount: Rs. {discountAmount:F2}");
+    Console.WriteLine($"Final Price: Rs. {finalPrice:F2}");
   }
 }
