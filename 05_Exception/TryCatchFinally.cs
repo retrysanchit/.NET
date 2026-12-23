@@ -4,20 +4,25 @@ class TryCatchFinally
 {
   static void Main(string[] args)
   {
-    int[] arr = { 1, 2, 3 };
+    // int[] arr = { 1, 2, 3 };
+    int age = 3;
 
     try
     {
-      Console.WriteLine(arr[5]);
+      // Console.WriteLine(arr[5]);
+
+      if (age < 5)
+      {
+        throw new Exception("age sano xa, U legal no");
+      }
     }
-    catch (IndexOutOfRangeException)
+    catch (Exception e)
     {
-      // Console.Write("Invalid Index");
-      throw new Exception("Invalid Index Finding, dhanga le code lekh");
+      Console.WriteLine("Exception: " + e.Message);
     }
     finally
     {
-      Console.WriteLine("This will runs again.");
+      Console.WriteLine("Finally: This will runs again.");
     }
   }
 }
