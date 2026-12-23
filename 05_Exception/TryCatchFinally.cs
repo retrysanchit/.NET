@@ -13,10 +13,11 @@ class TryCatchFinally
     catch (IndexOutOfRangeException)
     {
       // Console.Write("Invalid Index");
+      throw new Exception("Invalid Index Finding, dhanga le code lekh");
     }
-    // finally
-    // {
-    //   Console.WriteLine("This will runs again.");
-    // }
+    finally
+    {
+      Console.WriteLine("This will runs again.");
+    }
   }
 }
